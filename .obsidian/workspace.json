@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/ПОЛЬЗОВАНИЕ GIT.md",
+                "file": "public/Деловые Коммуникации/11 ПАРА Управление коммуникациями в проекте.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ПОЛЬЗОВАНИЕ GIT"
+              "title": "11 ПАРА Управление коммуникациями в проекте"
             }
           }
         ]
@@ -187,7 +187,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 200,
     "collapsed": true
   },
   "left-ribbon": {
@@ -204,7 +204,29 @@
   },
   "active": "a5b45bda16447c53",
   "lastOpenFiles": [
+    "public/Деловые Коммуникации/5 ПАРА Совещания.md",
+    "public/Деловые Коммуникации/6 ПАРА Публичное выступление.md",
+    "public/Деловые Коммуникации/7 ПАРА Презентации.md",
     "public/Деловые Коммуникации/10 ПАРА Технология и психология делового общения.md",
+    "public/Деловые Коммуникации/11 ПАРА Управление коммуникациями в проекте.md",
+    "public/Физика/ФИЗИКА ДВИЖЕНИЯ.md",
+    "public/Физика/Термодинамика.md",
+    "private/ПОЛЬЗОВАНИЕ LATEXSUIT.md",
+    "public/Программирование на Csharp/Блокчейн.md",
+    "public/Программирование на Csharp/Классы.md",
+    "public/Программирование на Csharp/Циклы.md",
+    "898.base",
+    "materials/{110910CA-8B1B-447D-8FB1-2C62643F7593}.png",
+    "public/Программирование на Csharp/dotnet ООП.md",
+    "public/Программирование на Csharp/Массивы.md",
+    "public/Программирование на Csharp/Операторы.md",
+    "public/Программирование на Csharp/Оптимизация и алгоритмизация.md",
+    "public/Программирование на Csharp/Пары до 21.09.26.md",
+    "public/Программирование на Csharp/Преобразование типов.md",
+    "public/Программирование на Csharp/Строки string.md",
+    "public/Программирование на Csharp/Суффиксы.md",
+    "public/Программирование на Csharp/Условия.md",
+    "private/ПОЛЬЗОВАНИЕ GIT.md",
     "materials/{6433CF73-DBD2-4A82-89F2-94960A1D4213}.png",
     "materials/{098EEC64-CAB2-4B0D-AD8A-B22C9CE394C0}.png",
     "public/Деловые Коммуникации/Вопросы 1-2..md",
@@ -215,40 +237,19 @@
     "Документ Microsoft Word.docx",
     "public/Деловые Коммуникации/9 ПАРА Конфликт.md",
     "public/Деловые Коммуникации/4 ПАРА Стратегии модели и тактики ведения переговоров.md",
-    "public/Деловые Коммуникации/7 ПАРА Презентации.md",
-    "public/Программирование на Csharp/Оптимизация и алгоритмизация.md",
     "{098EEC64-CAB2-4B0D-AD8A-B22C9CE394C0}.png",
     "{6433CF73-DBD2-4A82-89F2-94960A1D4213}.png",
-    "public/Программирование на Csharp/Строки string.md",
-    "public/Программирование на Csharp/Массивы.md",
     "materials/{3BAD81A5-82F1-4C6B-A703-E9E5E0DA2489}.png",
     "materials/{D09341F8-57C6-49DD-9871-3DA48C3EE355}.png",
-    "public/Программирование на Csharp/Циклы.md",
-    "public/Программирование на Csharp/Условия.md",
     "public/Программирование на Csharp/Типы данных.md",
-    "public/Программирование на Csharp/Суффиксы.md",
-    "public/Программирование на Csharp/Преобразование типов.md",
     "public/Программирование на Csharp/Переменные.md",
-    "public/Программирование на Csharp/Пары до 21.09.26.md",
-    "public/Программирование на Csharp/Операторы.md",
-    "public/Программирование на Csharp/2310 пара.md",
     "materials/~$Deepreader_презентация.pptx",
-    "public/Деловые Коммуникации/1 ПАРА Деловые коммуникации.md",
-    "public/Деловые Коммуникации/8 ПАРА Деловые письма.md",
     "materials/Deepreader_презентация.pptx",
     "materials/{4112DB8E-FF9B-4C1B-93B9-01F7B573E71F}.png",
-    "public/Деловые Коммуникации/6 ПАРА Публичное выступление.md",
-    "public/English/My dream trip.md",
     "public/English/~$DreamTrip.pptx",
     "public/English/pptCB4F.tmp",
-    "public/English/DreamTrip.pptx",
     "public/{9BE6A792-B275-4CB4-B840-7D0A028885C2}.png",
-    "private/ПОЛЬЗОВАНИЕ LATEXSUIT.md",
-    "private/ПОЛЬЗОВАНИЕ GIT.md",
-    "public/English/ДОКЛАД.md",
-    "public/Матеша/МАТРИЦЫ.md",
     "materials/{DFBFD57E-4567-4D58-8771-43F1941AD334}.png",
-    "materials/Pasted image 20260920224631.png",
     "Без названия.canvas"
   ]
 }
